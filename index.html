@@ -143,6 +143,25 @@
             <a href="mailto:info@tpsdistribuidora.com.br?subject=Cota%C3%A7%C3%A3o%20Chandler%20Engineering%20%7C%202328-900">Cotar 2328-900</a>
           </article>
         </div>
+        <div id="atmosfericos">
+          <h2>Consistômetros atmosféricos</h2>
+          <div class="grid">
+          <article id="modelo-1200">
+            <small>Cimentação</small>
+            <h3><a href="1200/index.html">1200</a></h3>
+            <strong>Consistômetro atmosférico</strong>
+            <p>Condicionamento de pastas de cimento para ensaios de reologia e perda de fluido.</p>
+            <a href="mailto:info@tpsdistribuidora.com.br?subject=Cota%C3%A7%C3%A3o%20%7C%20Consist%C3%B4metro%20atmosf%C3%A9rico%201200">Cotar 1200</a>
+          </article>
+          <article id="modelo-1250">
+            <small>Cimentação</small>
+            <h3><a href="1250/index.html">1250</a></h3>
+            <strong>Consistômetro atmosférico</strong>
+            <p>Registrador gráfico integrado para acompanhar a temperatura e a consistência da pasta.</p>
+            <a href="mailto:info@tpsdistribuidora.com.br?subject=Cota%C3%A7%C3%A3o%20%7C%20Consist%C3%B4metro%20atmosf%C3%A9rico%201250">Cotar 1250</a>
+          </article>
+          </div>
+        </div>
         <p hidden role="status">Nenhum equipamento encontrado. <a href="#contato">Consulte a TPS sobre outros modelos.</a>
         </p>
       </section>
@@ -194,6 +213,8 @@
           if (!produto.hidden) encontrados++;
         }
 
+        const grupo = document.getElementById('atmosfericos');
+        grupo.hidden = !grupo.querySelector('article:not([hidden])');
         aviso.hidden = encontrados > 0;
       });
     </script>

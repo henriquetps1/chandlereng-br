@@ -12,11 +12,11 @@ Na prévia inicial, incluir bandeiras com nomes dos idiomas. [Pendência LATAM n
 
 ## Conferência de 28/12/2026
 
-57 referências recebidas, 51 URLs distintas após retirar repetições e a âncora do 6100. Das 51, 45 entram na tabela. As seis restantes são três comunicados, uma categoria, um segundo caminho do 3330 e a página de instrumentos de pressão. Somamos três páginas técnicas, Q6000, 6700-M e 6700. São 48 registros de origem, incluindo famílias e softwares. A quantidade de fichas comerciais depende da validação das variantes.
+57 referências recebidas, 51 URLs distintas após retirar repetições e a âncora do 6100. Das 51, 45 entram na tabela. As seis restantes são três comunicados, uma categoria, um segundo caminho do 3330 e a página de instrumentos de pressão. Somamos três páginas técnicas, Q6000, 6700-M e 6700. São 48 registros de origem, incluindo famílias e softwares. O catálogo passa a ter 49 entradas porque 1200 e 1250 têm fichas próprias com a mesma fonte.
 
 Os nomes em inglês reproduzem a identificação das fontes. A classificação é editorial. Na navegação, associar os viscosímetros também a perfuração e estimulação, e o 6100 e os Slurry Carts a reservatórios. Manter uma ficha por produto e por idioma.
 
-### Cimentação de poços (24)
+### Cimentação de poços (25)
 
 | Produto e fonte oficial | Observação |
 | --- | --- |
@@ -33,13 +33,14 @@ Os nomes em inglês reproduzem a identificação das fontes. A classificação �
 | [8040 Dual Cell HPHT Consistometer](https://www.chandlereng.com/Products/Oil-Well-Cementing/Consistometers/8040-Dual-Cell-HPHT-Consistometer) | Mapeado |
 | [8340 Single Cell HPHT Consistometer](https://www.chandlereng.com/Products/Oil-Well-Cementing/Consistometers/8340-Single-Cell-HPHT-Consistometer) | Mapeado |
 | [5270 Data Acquisition And Control Software](https://www.chandlereng.com/Products/Oil-Well-Cementing/Data-Acquisition/5270-Data-Acquisition-And-Control-Software) | Mapeado |
-| [5265 MGSA Mechanical Gel Strength](https://www.chandlereng.com/Products/Oil-Well-Cementing/Gel-Strength-Gas-Migration/5265-MGSA-Mechanical-Gel-Strength) | Checar relação com 5265MG |
+| [5265 MGSA Mechanical Gel Strength](https://www.chandlereng.com/Products/Oil-Well-Cementing/Gel-Strength-Gas-Migration/5265-MGSA-Mechanical-Gel-Strength) | Sistema independente, ficha própria |
 | [5265 Static Gel Strength](https://www.chandlereng.com/Products/Oil-Well-Cementing/Gel-Strength-Gas-Migration/5265-Static-Gel-Strength) | Mapeado |
-| [5265MG Mechanical Gel Strength](https://www.chandlereng.com/Products/Oil-Well-Cementing/Gel-Strength-Gas-Migration/5265MG-Mechanical-Gel-Strength) | Checar relação com 5265 MGSA |
+| [5265MG Mechanical Gel Strength](https://www.chandlereng.com/Products/Oil-Well-Cementing/Gel-Strength-Gas-Migration/5265MG-Mechanical-Gel-Strength) | Sistema independente, ficha própria |
 | [7200 Cement Hydration Analyzer](https://www.chandlereng.com/Products/Oil-Well-Cementing/Gel-Strength-Gas-Migration/7200-Cement-Hydration-Analyzer) | Mapeado |
 | [7170 Lost Circulation Material Apparatus](https://www.chandlereng.com/Products/Oil-Well-Cementing/Lost-Circulation/7170-Lost-Circulation-Material-Apparatus) | Mapeado |
 | [6265 Mechanical Properties Analyzer](https://www.chandlereng.com/Products/Oil-Well-Cementing/Mechanical-Properties/6265-Mechanical-Properties-Analyzer) | Mapeado |
-| [1200 & 1250 Atmospheric Consistometer](https://www.chandlereng.com/Products/Oil-Well-Cementing/Consistometers/1200-and-1250-Atmospheric-Consistometer) | Dois modelos na mesma fonte |
+| [1200 Atmospheric Consistometer](https://www.chandlereng.com/Products/Oil-Well-Cementing/Consistometers/1200-and-1250-Atmospheric-Consistometer) | [Ficha TPS](../1200/index.html) |
+| [1250 Atmospheric Consistometer](https://www.chandlereng.com/Products/Oil-Well-Cementing/Consistometers/1200-and-1250-Atmospheric-Consistometer) | [Ficha TPS](../1250/index.html) |
 | [3260 Constant Speed Mixer](https://www.chandlereng.com/Products/Oil-Well-Cementing/Slurry-Preparation/3260-Constant-Speed-Mixer) | Mapeado |
 | [3265 Wettability Tester](https://www.chandlereng.com/Products/Oil-Well-Cementing/Slurry-Preparation/3265-Wettability-Tester) | Mapeado |
 | [4300 Static Fluid Loss](https://www.chandlereng.com/Products/Oil-Well-Cementing/Fluid-Loss/4300-Static-Fluid-Loss) | Mapeado |
@@ -61,8 +62,8 @@ Os nomes em inglês reproduzem a identificação das fontes. A classificação �
 | [7550 HPHT Viscometer](https://www.chandlereng.com/Products/Stimulation-and-Fracturing/Pressurized-Viscometers/7550-HPHT-Viscometer) | Mapeado |
 | [7600 Ultra HPHT Viscometer](https://www.chandlereng.com/Products/Stimulation-and-Fracturing/Pressurized-Viscometers/7600-Ultra-HPHT-Viscometer) | Mapeado |
 | [5400 Dynamic Scale Deposition Loop System](https://www.chandlereng.com/Products/Dynamic-Scale-Loop/5400-Dynamic-Scale-Deposition-Loop-System) | Mapeado |
-| [8500 Pressurized Foam Rheometer](https://www.chandlereng.com/Products/Pressurized-Foam-Rheometer/8500-Pressurized-Foam-Rheometer) | Título incorreto no original |
-| [5600 AUTO Shear History Simulator](https://www.chandlereng.com/Products/Shear-History-Simulator/6700-Friction-Flow-Loop-System) | URL menciona 6700. Verificar antes de criar ficha |
+| [8500 Pressurized Foam Rheometer](https://www.chandlereng.com/Products/Pressurized-Foam-Rheometer/8500-Pressurized-Foam-Rheometer) | Mapeado |
+| [5600 AUTO Shear History Simulator](https://www.chandlereng.com/Products/Shear-History-Simulator/6700-Friction-Flow-Loop-System) | Ficha própria para o 5600 AUTO, separada do 6700 |
 | [5600 Shear History Simulator](https://www.chandlereng.com/Products/Shear-History-Simulator/5600-Shear-History-Simulator) | Mapeado |
 
 ### Comportamento de fases (7)
@@ -75,7 +76,7 @@ Os nomes em inglês reproduzem a identificação das fontes. A classificação �
 | [2347 Floating Piston Cylinder](https://www.chandlereng.com/Products/Reservoir-Analysis/Drilling-Fluids/2347-Floating-Piston-Cylinder) | Mapeado |
 | [2353 Equilibrium Flash Separator](https://www.chandlereng.com/Products/Reservoir-Analysis/Drilling-Fluids/2353-Equilibrium-Flash-Separator) | Mapeado |
 | [3000 PVT Phase Behavior System](https://www.chandlereng.com/Products/Reservoir-Analysis/Drilling-Fluids/3000-PVT-Phase-Behavior-System) | Ficha TPS |
-| [3000-CP Positive Displacement Pump System](https://www.chandlereng.com/Products/Reservoir-Analysis/Drilling-Fluids/3000-CP-Positive-Displacement-Pump-System) | 3000-CP-011 e 3000-CP-017 |
+| [3000-CP Positive Displacement Pump System](https://www.chandlereng.com/Products/Reservoir-Analysis/Drilling-Fluids/3000-CP-Positive-Displacement-Pump-System) | Página única para 3000-CP-011 e 3000-CP-017 |
 
 ### Bombas Quizix e software (4)
 
@@ -102,11 +103,8 @@ Os nomes em inglês reproduzem a identificação das fontes. A classificação �
 ## Referências complementares
 
 - Repetições do 7720, [6100 com âncora](https://www.chandlereng.com/Products/Stimulation-and-Fracturing/Formation-Response/6100-Formation-Response#accordion-panel-1), Slurry Carts, 5550, 7550 e 7600 foram consolidadas.
-- [3330 em reologia](https://www.chandlereng.com/Products/In-Line-Viscometers/3330-In-Line-Viscometer) e 8500 mostram 5400 no título da aba. O cabeçalho e o texto identificam os produtos corretos.
 - [Categoria Quizix](https://www.chandlereng.com/Products/Copy-of-Quizix-Precision-Pumps). Manter o comparador com 14 variantes.
 - [Comunicado 6700-M](https://www.chandlereng.com/Press-Releases/6700-M-Mini-Loop-System), [6700](https://www.chandlereng.com/Press-Releases/6700-Friction-Flow-Loop-System) e [4268-E](https://www.chandlereng.com/Press-Releases/Model-4268-E-Cement-Expansion-Cell). Não foi possível consultar esses comunicados. Usar as fichas técnicas da tabela.
-- [Instrumentos de pressão](https://www.chandlereng.com/Products/Deadweight-Testers-and-Gauges). O corpo descreve o viscosímetro 7600. Não cadastrar equipamentos de pressão com esses dados.
-- O 5600 AUTO tem descrição distinta do 5600. Confirmar código e endereço antes de publicar. Não confundir com o sistema de atrito 6700.
 
 ## Critérios de revisão
 
