@@ -28,3 +28,6 @@ Abra index.html localmente. HTML estático em português, sem instalação. Cota
 ## Antes da publicação
 
 Validar imagens e marcas, endereço comercial de destino, navegação em dispositivos móveis e redirecionamentos de index.html para as URLs canônicas. Atualizar as fichas e o comparador juntos quando houver revisão do fabricante.
+## Créditos dos materiais
+
+Cada imagem do fabricante deve trazer em figcaption o crédito à Chandler Engineering e o link para a página original do produto. Respeitar o titular indicado no material. Identificar os PDFs pelo fabricante, tipo de documento e modelo, com link direto ao original. Conferir o conteúdo de cada arquivo antes de vinculá-lo. Para o 2328-900 manter apenas a página oficial até localizar o PDF correspondente.
